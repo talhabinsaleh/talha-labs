@@ -38,7 +38,7 @@ export const videos: Record<string, VideoConfig> = {
     Problem: S.CartProblem,
     steps: ["Connect your store", "Cart left behind", "WhatsApp reminder", "Sale recovered"],
     Action: S.CartAction,
-    result: { value: 84, prefix: "$", label: "back from one message. Pay only when sales come back." },
+    result: { value: 84, prefix: "$", label: "back from one message. Free for 25 carts a month." },
     tagline: "Win back abandoned carts on WhatsApp.",
     cta,
     forYou: ["You sell online with Shopify or WooCommerce", "Your shoppers live on WhatsApp", "You want lost sales back, not more ads"],

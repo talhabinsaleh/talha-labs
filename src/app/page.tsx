@@ -4,7 +4,7 @@ import { products, site, statusLabel } from "@/data/products";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export default function Home() {
-  const featured = products.find((p) => p.slug === "droplens")!;
+  const featured = products.find((p) => p.slug === "cartping")!;
   return (
     <>
       {/* hello */}
@@ -40,7 +40,7 @@ export default function Home() {
           </div>
           <div>
             <p className="font-mono text-xs uppercase tracking-widest text-muted">Newest tool · {statusLabel[featured.status]}</p>
-            <h2 className="mt-3 font-display text-3xl font-medium leading-snug">{featured.name}: why did traffic drop when rankings didn&apos;t?</h2>
+            <h2 className="mt-3 font-display text-3xl font-medium leading-snug">{featured.name}: {featured.tagline}</h2>
             <p className="mt-4 leading-relaxed text-ink-2">{featured.problem}</p>
             <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
               <Link href={`/products/${featured.slug}`} className="font-semibold underline decoration-marker decoration-2 underline-offset-4">Read about it</Link>
