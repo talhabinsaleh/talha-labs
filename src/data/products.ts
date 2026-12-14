@@ -63,7 +63,7 @@ export const products: Product[] = [
       "Excel and Google Sheets export",
     ],
     audience: "SEO specialists, content teams and agencies",
-    price: "Free",
+    price: "$5 / month",
     proof: "Built for a real SEO agency workflow and used on client topical maps.",
     liveUrl: "https://fanout-radar-talha.vercel.app",
     video: "/videos/fanout-radar.mp4",

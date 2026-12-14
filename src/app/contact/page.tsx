@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Write to me", description: "Ask for 
 
 export default function ContactPage() {
   return (
-    <section className="mx-auto grid max-w-5xl gap-12 px-5 py-14 md:grid-cols-[1fr_1.3fr]">
+    <section className="mx-auto grid max-w-6xl gap-12 px-5 py-14 md:grid-cols-[1fr_1.3fr]">
       <div>
         <p className="font-hand text-2xl text-marker">write to me</p>
         <h1 className="mt-2 font-display text-5xl font-medium leading-tight tracking-tight">Which tool do you want?</h1>

@@ -29,7 +29,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
 
   return (
     <>
-      <section className="mx-auto max-w-5xl px-5 pb-14 pt-10">
+      <section className="mx-auto max-w-6xl px-5 pb-14 pt-10">
         <Link href="/#tools" className="font-mono text-xs uppercase tracking-widest text-muted hover:text-ink">← all tools</Link>
         <div className="mt-8 grid items-start gap-10 md:grid-cols-[1fr_1.2fr]">
           <div className="fade-up">
@@ -59,7 +59,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
       </section>
 
       <section className="border-y rule bg-card">
-        <div className="mx-auto grid max-w-5xl gap-10 px-5 py-14 md:grid-cols-[260px_1fr]">
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[260px_1fr]">
           <p className="font-hand text-2xl text-marker">the problem, honestly</p>
           <div>
             <p className="font-display text-2xl font-medium leading-snug md:text-3xl">{p.problem}</p>
@@ -71,7 +71,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-5xl gap-10 px-5 py-14 md:grid-cols-[260px_1fr]">
+      <section className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[260px_1fr]">
         <h2 className="font-display text-3xl font-medium">How it works</h2>
         <ol className="space-y-6">
           {p.steps.map((s, i) => (
@@ -87,7 +87,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
       </section>
 
       <section id="sample" className="scroll-mt-6 border-y rule bg-paper-2/60">
-        <div className="mx-auto max-w-5xl px-5 py-14">
+        <div className="mx-auto max-w-6xl px-5 py-14">
           <div className="flex flex-wrap items-end justify-between gap-3">
             <h2 className="font-display text-3xl font-medium">Click the sample</h2>
             <p className="font-hand text-xl text-muted">made-up data, real behaviour</p>
@@ -96,7 +96,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-5xl gap-10 px-5 py-14 md:grid-cols-[1fr_320px]">
+      <section className="mx-auto grid max-w-6xl gap-10 px-5 py-14 md:grid-cols-[1fr_320px]">
         <div>
           <h2 className="font-display text-3xl font-medium">What you get</h2>
           <ul className="mt-6 space-y-2.5 text-[17px]">
@@ -134,7 +134,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
         </div>
       </section>
 
-      <section id="access" className="scroll-mt-6 mx-auto max-w-5xl px-5 pb-16">
+      <section id="access" className="scroll-mt-6 mx-auto max-w-6xl px-5 pb-16">
         <div className="grid gap-10 border-t-2 border-ink pt-10 md:grid-cols-[260px_1fr]">
           <div>
             <h2 className="font-display text-3xl font-medium">{live ? "Questions?" : `Want ${p.name} early?`}</h2>

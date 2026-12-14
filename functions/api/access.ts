@@ -6,7 +6,7 @@ interface Env {
   ADMIN_KEY?: string;
 }
 
-const PRODUCTS = ["general", "fanout-radar", "droplens", "cartping", "autorank", "pageforge", "paytrail"];
+const PRODUCTS = ["general", "idea", "fanout-radar", "droplens", "cartping", "autorank", "pageforge", "paytrail"];
 const clean = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
 const json = (data: unknown, status = 200) => Response.json(data, { status });
 

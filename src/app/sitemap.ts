@@ -5,7 +5,7 @@ import { products, site } from "@/data/products";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: site.url },
-    { url: `${site.url}/contact` },
+    ...["tools", "pricing", "build-with-me", "about", "contact"].map((p) => ({ url: `${site.url}/${p}` })),
     ...products.map((p) => ({ url: `${site.url}/products/${p.slug}` })),
   ];
 }
