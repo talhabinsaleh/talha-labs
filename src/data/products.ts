@@ -15,6 +15,7 @@ export type Product = {
   compare?: string; // cheapest competitor, for the price card
   proof: string; // market proof, honest
   liveUrl?: string;
+  demoUrl?: string; // working app demo, for products still in development
   video: string; // path under /public
   poster: string;
 };
@@ -72,6 +73,7 @@ export const products: Product[] = [
     slug: "droplens",
     name: "DropLens",
     status: "building",
+    demoUrl: "https://droplens-7n1.pages.dev/app?demo=1",
     color: "#3b82f6",
     tagline: "Find the keywords Google's AI Overviews took, and prove it to clients.",
     problem:

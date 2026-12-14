@@ -42,7 +42,11 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
               ) : (
                 <a href="#access" className="rounded-full px-6 py-3 font-semibold text-white" style={{ background: p.color }}>Request early access</a>
               )}
-              <a href="#sample" className="rounded-full border border-white/20 px-6 py-3 font-semibold hover:bg-white/10">Try the sample</a>
+              {p.demoUrl ? (
+                <a href={p.demoUrl} target="_blank" rel="noopener" className="rounded-full border border-white/20 px-6 py-3 font-semibold hover:bg-white/10">Try the live demo ↗</a>
+              ) : (
+                <a href="#sample" className="rounded-full border border-white/20 px-6 py-3 font-semibold hover:bg-white/10">Try the sample</a>
+              )}
             </div>
             <p className="mt-4 text-sm text-white/50">{p.price}{!live && ` · ${site.trialDays}-day free trial at launch`}</p>
           </div>
