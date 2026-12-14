@@ -51,10 +51,10 @@ export const videos: Record<string, VideoConfig> = {
     Problem: S.AutoRankProblem,
     steps: ["Connect Search Console", "Find page-2 keywords", "Write & approve", "Publish & re-check"],
     Action: S.AutoRankAction,
-    result: { value: 30, suffix: " keywords", label: "moved from page 2 toward page 1, on autopilot" },
-    tagline: "SEO that runs itself, guided by your real data.",
+    result: { value: 30, suffix: " keywords", label: "found on page 2, planned into a month of articles" },
+    tagline: "Your SEO content calendar, from your real data.",
     cta,
-    forYou: ["You own a small business website", "You have no time to write blog posts", "You want Google traffic that grows itself"],
+    forYou: ["You own a small business website", "You have no time to write blog posts", "You want articles Google is already half-ranking"],
   },
   pageforge: {
     name: "PageForge",
