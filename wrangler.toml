@@ -1,0 +1,8 @@
+name = "talha-labs"
+pages_build_output_dir = "out"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "talha-labs"
+database_id = "ae63e857-a6c6-4cd3-b514-e0c5e1690648"

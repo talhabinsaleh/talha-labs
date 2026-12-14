@@ -1,0 +1,231 @@
+export type Status = "live" | "building" | "next";
+
+export type Product = {
+  slug: string;
+  name: string;
+  status: Status;
+  color: string; // accent colour for this product
+  tagline: string; // one line, shown on cards
+  problem: string; // the pain, short
+  story: { title: string; body: string };
+  steps: { title: string; body: string }[];
+  features: string[];
+  audience: string;
+  price: string;
+  compare?: string; // cheapest competitor, for the price card
+  proof: string; // market proof, honest
+  liveUrl?: string;
+  video: string; // path under /public
+  poster: string;
+};
+
+export const site = {
+  name: "Talha Labs",
+  tagline: "Small, sharp SaaS tools for SEO teams, founders and online stores.",
+  email: "talhabinsalehasif32@gmail.com",
+  whatsapp: "8801700547094",
+  whatsappLabel: "+880 1700-547094",
+  url: "https://talha-labs.pages.dev",
+  trialDays: 7,
+};
+
+export const statusLabel: Record<Status, string> = {
+  live: "Live",
+  building: "In development",
+  next: "Coming next",
+};
+
+export const products: Product[] = [
+  {
+    slug: "fanout-radar",
+    name: "Fanout Radar",
+    status: "live",
+    color: "#8b5cf6",
+    tagline: "See the exact searches ChatGPT and Gemini run before they answer.",
+    problem:
+      "When ChatGPT answers a buyer, it quietly runs its own Google-style searches first. If you don't know those searches, you can't write the pages that get cited.",
+    story: {
+      title: "Why people use it",
+      body: "An SEO team was writing content from keyword tools, but ChatGPT kept citing competitors. With Fanout Radar they ran their buyers' real questions, saw the hidden searches ChatGPT made (\"best CRM for small agency 2026\", \"CRM pricing comparison\"), and wrote pages for exactly those searches.",
+    },
+    steps: [
+      { title: "Install the extension", body: "Add it to Chrome and open ChatGPT or Gemini as usual." },
+      { title: "Ask or run a batch", body: "Type one question or load a list of prompts from a Google Sheet." },
+      { title: "Capture the fan-out", body: "Every hidden search query and cited source is recorded per prompt." },
+      { title: "Export", body: "Download an Excel report or send rows to a Google Sheet." },
+    ],
+    features: [
+      "Captures ChatGPT web-search queries and sources",
+      "Gemini sources and citations",
+      "Batch mode from any Google Sheet",
+      "Target-country research",
+      "Excel and Google Sheets export",
+    ],
+    audience: "SEO specialists, content teams and agencies",
+    price: "Free",
+    proof: "Built for a real SEO agency workflow and used on client topical maps.",
+    liveUrl: "https://fanout-radar-talha.vercel.app",
+    video: "/videos/fanout-radar.mp4",
+    poster: "/videos/fanout-radar.jpg",
+  },
+  {
+    slug: "droplens",
+    name: "DropLens",
+    status: "building",
+    color: "#3b82f6",
+    tagline: "Find the keywords Google's AI Overviews took, and prove it to clients.",
+    problem:
+      "Traffic drops while rankings look fine. Clients blame the agency, and the agency has no proof that Google's AI answers took the clicks.",
+    story: {
+      title: "Why clients need it",
+      body: "An agency's dental client lost 30% of clicks in a month and threatened to leave. DropLens showed that rankings and impressions held, but clicks fell on 41 \"why does my tooth hurt\" questions, the exact pattern of AI Overviews. The agency sent the branded report and kept the client.",
+    },
+    steps: [
+      { title: "Connect Search Console", body: "Sign in with Google and pick a site. Read-only access." },
+      { title: "We keep the history", body: "Data is saved every day, so you keep more than Google's 16 months." },
+      { title: "Drop finder", body: "Queries where clicks fell but rank and impressions held are flagged in red." },
+      { title: "Client report", body: "A white-label PDF with clicks lost and the reason, sent monthly." },
+    ],
+    features: [
+      "AI Overview drop pattern finder",
+      "Estimated clicks lost per query",
+      "Unlimited history and exports",
+      "White-label PDF reports",
+      "Monthly auto-email to clients",
+    ],
+    audience: "SEO agencies, freelancers and in-house SEO teams",
+    price: "$5 / month",
+    compare: "SEO STACK starts at about $19.99 / month",
+    proof: "SEO STACK earns about $22K a month just storing Search Console data. DropLens adds the answer every client asks for.",
+    video: "/videos/droplens.mp4",
+    poster: "/videos/droplens.jpg",
+  },
+  {
+    slug: "cartping",
+    name: "CartPing",
+    status: "next",
+    color: "#22c55e",
+    tagline: "Win back abandoned carts on WhatsApp. Pay only when a sale comes back.",
+    problem:
+      "Most shoppers leave items in the cart. Reminder emails go unread, but in many countries everyone reads WhatsApp.",
+    story: {
+      title: "Why stores need it",
+      body: "A clothing store in Brazil gets 200 carts a day and only 60 orders. Emails to the other 140 are barely opened. A short WhatsApp message with the cart link, in Portuguese, brings a share of those sales back the same day.",
+    },
+    steps: [
+      { title: "Install the plugin", body: "Shopify or WooCommerce, then connect your own WhatsApp Business number." },
+      { title: "Cart left behind", body: "30–60 minutes later the shopper gets a friendly message with their cart link." },
+      { title: "Second nudge", body: "After 24 hours, an optional small discount." },
+      { title: "See money recovered", body: "Every recovered order shows on the dashboard." },
+    ],
+    features: [
+      "Shopify and WooCommerce",
+      "Uses your own WhatsApp Business account",
+      "Ready messages in many languages",
+      "Optional discount on the second message",
+      "Recovered revenue dashboard",
+    ],
+    audience: "Online stores where customers live on WhatsApp",
+    price: "Free for 25 carts, then $5 / month",
+    proof: "CartBoss made about $69K in 30 days with the same pay-per-result model over SMS.",
+    video: "/videos/cartping.mp4",
+    poster: "/videos/cartping.jpg",
+  },
+  {
+    slug: "autorank",
+    name: "AutoRank",
+    status: "next",
+    color: "#f97316",
+    tagline: "SEO that runs itself, guided by your real Search Console data.",
+    problem:
+      "Small companies know they need SEO, but agencies cost $1,000+ a month and nobody on the team has time to write every week.",
+    story: {
+      title: "Why clients need it",
+      body: "A small SaaS company had 30 keywords sitting on page 2. AutoRank found them in Search Console, planned a month of articles, wrote drafts for approval, published them, and rewrote the two pages that still did not move after four weeks.",
+    },
+    steps: [
+      { title: "Connect site and Search Console", body: "WordPress or Webflow, plus your own AI key." },
+      { title: "Find the near wins", body: "Keywords at positions 8–20 and questions buyers ask Google and ChatGPT." },
+      { title: "Write and approve", body: "Drafts appear in a calendar; you approve before anything goes live." },
+      { title: "Publish and re-check", body: "Pages that don't move after a few weeks get rewritten." },
+    ],
+    features: [
+      "Monthly content calendar from real data",
+      "Human approval before publishing",
+      "WordPress and Webflow publishing",
+      "Internal links added automatically",
+      "Rewrites pages that don't rank",
+    ],
+    audience: "Startups, SaaS founders and small online businesses",
+    price: "$10 / month",
+    compare: "RankAI starts at about $49–199 / month",
+    proof: "RankAI earns about $56K a month selling SEO as a self-running service.",
+    video: "/videos/autorank.mp4",
+    poster: "/videos/autorank.jpg",
+  },
+  {
+    slug: "pageforge",
+    name: "PageForge",
+    status: "next",
+    color: "#ec4899",
+    tagline: "Blog posts and hundreds of programmatic SEO pages from one template.",
+    problem:
+      "Founders want to show up for hundreds of searches like \"X alternatives\" or \"service in city\", but writing 200 pages by hand is impossible.",
+    story: {
+      title: "Why founders need it",
+      body: "An invoicing app wanted to appear for \"[competitor] alternative\" for 200 competitors. With one template and a table of competitors, PageForge built 200 useful comparison pages and published them to Webflow in an afternoon.",
+    },
+    steps: [
+      { title: "Add your website", body: "PageForge studies your site and competitors." },
+      { title: "Pick a template", body: "\"[tool] alternatives\", \"[service] in [city]\" and more." },
+      { title: "Add a data table", body: "Each row becomes a page with real facts, not filler." },
+      { title: "Publish", body: "WordPress, Webflow or Framer, with internal links." },
+    ],
+    features: [
+      "Programmatic pages from a template and a table",
+      "Blog posts with images and fact checks",
+      "Your own AI key, so you control the cost",
+      "CMS publishing",
+      "Search Console tracking per page",
+    ],
+    audience: "Founders, indie hackers and small SaaS teams",
+    price: "$5 / month",
+    compare: "SEOBOT starts at about $49 / month",
+    proof: "SEOBOT earns about $28K a month and grows around 13% a month.",
+    video: "/videos/pageforge.mp4",
+    poster: "/videos/pageforge.jpg",
+  },
+  {
+    slug: "paytrail",
+    name: "PayTrail",
+    status: "next",
+    color: "#14b8a6",
+    tagline: "See which channel brings paying customers, not just visitors.",
+    problem:
+      "Analytics shows where visitors come from. It doesn't show which channel actually brings the money.",
+    story: {
+      title: "Why founders need it",
+      body: "A founder posted on X, wrote on Reddit and ran Google Ads. X sent the most visitors, so that's where the time went. PayTrail matched each payment to its first visit and showed Reddit visitors paid three times more.",
+    },
+    steps: [
+      { title: "Add one script", body: "A tiny cookie-free script on your site." },
+      { title: "Connect payments", body: "Stripe or Shopify, read-only." },
+      { title: "Match money to visits", body: "Each payment is linked to the visit that brought the buyer." },
+      { title: "Revenue by channel", body: "See money per channel, post and page." },
+    ],
+    features: [
+      "Cookie-free tracking",
+      "Stripe and Shopify",
+      "Revenue by channel, campaign, post and page",
+      "Instagram and WhatsApp link tracking",
+      "Free plan to start",
+    ],
+    audience: "Founders and small online stores",
+    price: "Free, then $5 / month",
+    proof: "DataFast earns about $26K a month from revenue-first analytics.",
+    video: "/videos/paytrail.mp4",
+    poster: "/videos/paytrail.jpg",
+  },
+];
+
+export const getProduct = (slug: string) => products.find((p) => p.slug === slug);
