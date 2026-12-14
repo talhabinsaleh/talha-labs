@@ -23,6 +23,8 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
   const p = getProduct((await params).slug);
   if (!p) notFound();
   const live = p.status === "live";
+  const free = p.price === "Free";
+  const liveCta = free ? "Get it free" : `Start the ${site.trialDays}-day free trial`;
   const n = products.findIndex((x) => x.slug === p.slug) + 1;
 
   return (
@@ -38,7 +40,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
             <p className="mt-4 text-xl leading-relaxed text-ink-2">{p.tagline}</p>
             <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3">
               {live && p.liveUrl ? (
-                <a href={p.liveUrl} className="bg-ink px-5 py-3 font-semibold text-paper transition hover:bg-marker">Get it free</a>
+                <a href={p.liveUrl} className="bg-ink px-5 py-3 font-semibold text-paper transition hover:bg-marker">{liveCta}</a>
               ) : (
                 <a href="#access" className="bg-ink px-5 py-3 font-semibold text-paper transition hover:bg-marker">Ask for early access</a>
               )}
@@ -48,7 +50,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
                 <a href="#sample" className="font-semibold underline decoration-marker decoration-2 underline-offset-4">Click the sample</a>
               )}
             </div>
-            <p className="mt-5 text-[15px] text-muted">{p.price}{!live && ` · ${site.trialDays} days free when it launches`}</p>
+            <p className="mt-5 text-[15px] text-muted">{p.price}{!live ? ` · ${site.trialDays} days free when it launches` : !free ? ` · first ${site.trialDays} days free` : ""}</p>
           </div>
           <div className="taped bg-card p-2 shadow-[0_10px_30px_rgba(28,26,22,0.14)] md:rotate-[0.8deg]">
             <VideoPlayer src={p.video} poster={p.poster} title={p.name} color={p.color} />
@@ -110,8 +112,14 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
           <p className="mt-2 font-display text-3xl font-medium">{p.price}</p>
           {p.compare && <p className="mt-2 text-sm text-muted">For comparison: {p.compare}.</p>}
           <ul className="mt-5 space-y-1.5 text-[15px]">
-            {live ? (
+            {live && free ? (
               <li>Free to install and use.</li>
+            ) : live ? (
+              <>
+                <li>{site.trialDays} days free, no card.</li>
+                <li>Sign in with Google and start.</li>
+                <li>To keep it, message me. Switched on the same day.</li>
+              </>
             ) : (
               <>
                 <li>{site.trialDays} days free, no card.</li>
@@ -121,7 +129,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
             )}
           </ul>
           <a href={live && p.liveUrl ? p.liveUrl : "#access"} className="mt-6 block bg-ink py-3 text-center font-semibold text-paper transition hover:bg-marker">
-            {live ? "Get it free" : "Ask for early access"}
+            {live ? liveCta : "Ask for early access"}
           </a>
         </div>
       </section>

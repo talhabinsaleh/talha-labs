@@ -4,10 +4,11 @@ import { products, site, statusLabel } from "@/data/products";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 const log = [
+  { date: "15 Dec 2026", text: "DropLens is live. Sign in with Google, pick a site, and the first 7 days are free." },
   { date: "15 Dec 2026", text: "DropLens works end to end: it reads Search Console, sorts every drop into AI Overview, ranking or demand, and prints a client report. You can try it with sample data now." },
   { date: "15 Dec 2026", text: "Made a short video for every tool. The music is my own, generated in code, so nobody's copyright is in it." },
   { date: "9 Dec 2026", text: "Fanout Radar 2.5: it now captures Gemini's sources as well as ChatGPT's hidden searches. Free, and the code is public." },
-  { date: "Next", text: "Google sign-in for DropLens, then CartPing (WhatsApp cart reminders)." },
+  { date: "Next", text: "CartPing: WhatsApp reminders for abandoned carts." },
 ];
 
 const faqs = [
@@ -61,13 +62,13 @@ export default function Home() {
             <VideoPlayer src={featured.video} poster={featured.poster} title={featured.name} color={featured.color} />
           </div>
           <div>
-            <p className="font-mono text-xs uppercase tracking-widest text-muted">What I&apos;m working on</p>
+            <p className="font-mono text-xs uppercase tracking-widest text-muted">Newest tool</p>
             <h2 className="mt-3 font-display text-3xl font-medium leading-snug">
               {featured.name}: why did traffic drop when rankings didn&apos;t?
             </h2>
             <p className="mt-4 leading-relaxed text-ink-2">{featured.problem}</p>
             <p className="mt-4 leading-relaxed text-ink-2">
-              It&apos;s nearly done. The app already runs with sample data, so you can click around it today.
+              It&apos;s live: sign in with Google and the first 7 days are free. Or click around the demo with sample data first.
             </p>
             <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
               <Link href={`/products/${featured.slug}`} className="font-semibold underline decoration-marker decoration-2 underline-offset-4">Read about it</Link>
@@ -85,7 +86,7 @@ export default function Home() {
       <section id="tools" className="mx-auto max-w-5xl scroll-mt-6 px-5 py-16">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <h2 className="font-display text-4xl font-medium">The tools</h2>
-          <p className="font-hand text-xl text-muted">one live, the rest on my desk ↓</p>
+          <p className="font-hand text-xl text-muted">two live, the rest on my desk ↓</p>
         </div>
         <ol className="mt-8 border-t-2 border-ink">
           {products.map((p, i) => (

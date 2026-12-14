@@ -72,7 +72,8 @@ export const products: Product[] = [
   {
     slug: "droplens",
     name: "DropLens",
-    status: "building",
+    status: "live",
+    liveUrl: "https://droplens-7n1.pages.dev",
     demoUrl: "https://droplens-7n1.pages.dev/app?demo=1",
     color: "#3b82f6",
     tagline: "Find the keywords Google's AI Overviews took, and prove it to clients.",
