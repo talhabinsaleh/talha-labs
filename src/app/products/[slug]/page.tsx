@@ -24,7 +24,8 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
   if (!p) notFound();
   const live = p.status === "live";
   const free = p.price === "Free";
-  const liveCta = free ? "Get it free" : `Start the ${site.trialDays}-day free trial`;
+  const freePlan = !free && p.price.startsWith("Free");
+  const liveCta = free ? "Get it free" : freePlan ? "Start free" : `Start the ${site.trialDays}-day free trial`;
   const n = products.findIndex((x) => x.slug === p.slug) + 1;
 
   return (
@@ -50,7 +51,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
                 <a href="#sample" className="font-semibold underline decoration-marker decoration-2 underline-offset-4">Click the sample</a>
               )}
             </div>
-            <p className="mt-5 text-[15px] text-muted">{p.price}{!live ? ` · ${site.trialDays} days free when it launches` : !free ? ` · first ${site.trialDays} days free` : ""}</p>
+            <p className="mt-5 text-[15px] text-muted">{p.price}{!live ? ` · ${site.trialDays} days free when it launches` : !free && !freePlan ? ` · first ${site.trialDays} days free` : ""}</p>
           </div>
           <div className="taped bg-card p-2 shadow-[0_10px_30px_rgba(28,26,22,0.14)] md:rotate-[0.8deg]">
             <VideoPlayer src={p.video} poster={p.poster} title={p.name} color={p.color} />
@@ -114,6 +115,12 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
           <ul className="mt-5 space-y-1.5 text-[15px]">
             {live && free ? (
               <li>Free to install and use.</li>
+            ) : live && freePlan ? (
+              <>
+                <li>Free plan, no card, no time limit.</li>
+                <li>Sign in with Google and start.</li>
+                <li>Need more? Message me. Switched on the same day.</li>
+              </>
             ) : live ? (
               <>
                 <li>{site.trialDays} days free, no card.</li>

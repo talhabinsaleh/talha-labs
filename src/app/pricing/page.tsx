@@ -28,7 +28,7 @@ export default function Pricing() {
                     <span className="text-sm text-muted">{p.tagline}</span>
                   </td>
                   <td className="whitespace-nowrap pr-4">{p.price}</td>
-                  <td className="whitespace-nowrap pr-4 text-ink-2">{site.trialDays} days, no card</td>
+                  <td className="whitespace-nowrap pr-4 text-ink-2">{p.price.startsWith("Free") ? "Free plan, no card" : `${site.trialDays} days, no card`}</td>
                   <td className={`whitespace-nowrap pr-4 font-mono text-xs uppercase tracking-wider ${p.status === "live" ? "text-[#2f7d4f]" : p.status === "building" ? "text-marker" : "text-muted"}`}>{statusLabel[p.status]}</td>
                   <td className="pr-4 text-right">
                     <Link href={`/products/${p.slug}`} className="whitespace-nowrap font-semibold underline decoration-marker decoration-2 underline-offset-4">
