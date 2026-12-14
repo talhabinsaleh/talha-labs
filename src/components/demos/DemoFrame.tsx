@@ -8,17 +8,10 @@ export function DemoFrame({
   children: React.ReactNode;
 }) {
   return (
-    <div className="overflow-hidden rounded-2xl border border-line bg-white shadow-xl">
-      <div className="flex items-center justify-between border-b border-line bg-paper px-4 py-2.5">
-        <div className="flex items-center gap-2">
-          <span className="h-3 w-3 rounded-full bg-[#ff5f57]" />
-          <span className="h-3 w-3 rounded-full bg-[#febc2e]" />
-          <span className="h-3 w-3 rounded-full bg-[#28c840]" />
-          <span className="ml-3 text-xs font-medium text-muted">{title}</span>
-        </div>
-        <span className="rounded-full px-2 py-0.5 text-[11px] font-semibold text-white" style={{ background: color }}>
-          Sample data
-        </span>
+    <div className="overflow-hidden border-2 border-ink bg-white">
+      <div className="flex items-center justify-between border-b-2 border-ink px-4 py-2">
+        <span className="font-mono text-xs text-ink">{title}</span>
+        <span className="font-mono text-[11px] uppercase tracking-wider" style={{ color }}>sample data</span>
       </div>
       <div className="p-4 sm:p-6">{children}</div>
     </div>

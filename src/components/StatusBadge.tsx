@@ -1,19 +1,13 @@
 import { Status, statusLabel } from "@/data/products";
 
-const styles: Record<Status, string> = {
-  live: "bg-emerald-500/15 text-emerald-600 ring-emerald-500/30",
-  building: "bg-sky-500/15 text-sky-600 ring-sky-500/30",
-  next: "bg-zinc-500/10 text-zinc-500 ring-zinc-500/25",
-};
+// Plain words with a small mark, not a glowing pill.
+const mark: Record<Status, string> = { live: "●", building: "◐", next: "○" };
+const tone: Record<Status, string> = { live: "text-[#2f7d4f]", building: "text-marker", next: "text-muted" };
 
 export function StatusBadge({ status, dark = false }: { status: Status; dark?: boolean }) {
   return (
-    <span
-      className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium ring-1 ${styles[status]} ${
-        dark && status === "next" ? "!text-white/70 !ring-white/20" : ""
-      }`}
-    >
-      <span className={`h-1.5 w-1.5 rounded-full bg-current ${status !== "next" ? "pulse-dot" : ""}`} />
+    <span className={`inline-flex items-center gap-1.5 font-mono text-xs uppercase tracking-wider ${dark ? "text-white/75" : tone[status]}`}>
+      <span aria-hidden>{mark[status]}</span>
       {statusLabel[status]}
     </span>
   );

@@ -33,4 +33,4 @@ One-time: `npx wrangler d1 create talha-labs` (put the id in wrangler.toml), `np
 cd video && npm install
 ./render.sh droplens      # renders frames with system Chrome and encodes public/videos/droplens.mp4 + poster
 ```
-Scenes live in `video/src/scenes.tsx`, text and timing in `video/src/config.tsx`.
+Scenes live in `video/src/scenes.tsx`, text and timing in `video/src/config.tsx`. Background music is original, synthesised from scratch by `video/music.py` (numpy), so it is copyright-free; each product gets its own key.

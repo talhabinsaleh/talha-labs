@@ -1,7 +1,7 @@
 import { VideoConfig } from "./Explainer";
 import * as S from "./scenes";
 
-const cta = "Watch · Try the sample · 7-day free trial";
+const cta = "7-day free trial · Message me to start";
 
 export const videos: Record<string, VideoConfig> = {
   "fanout-radar": {
@@ -15,6 +15,7 @@ export const videos: Record<string, VideoConfig> = {
     result: { value: 4, suffix: " searches", label: "hidden behind one question, now in your report" },
     tagline: "See the exact searches ChatGPT and Gemini run.",
     cta: "Free Chrome extension",
+    forYou: ["You do SEO and want AI search traffic", "You write content for ChatGPT & Gemini", "You want proof, not guesses"],
   },
   droplens: {
     name: "DropLens",
@@ -27,6 +28,7 @@ export const videos: Record<string, VideoConfig> = {
     result: { value: 885, suffix: " clicks", label: "lost each month, found and explained in one report" },
     tagline: "Find the keywords Google's AI Overviews took.",
     cta,
+    forYou: ["You run an SEO agency or freelance", "Clients ask why their traffic dropped", "You need a clear report in minutes"],
   },
   cartping: {
     name: "CartPing",
@@ -39,6 +41,7 @@ export const videos: Record<string, VideoConfig> = {
     result: { value: 84, prefix: "$", label: "back from one message. Pay only when sales come back." },
     tagline: "Win back abandoned carts on WhatsApp.",
     cta,
+    forYou: ["You sell online with Shopify or WooCommerce", "Your shoppers live on WhatsApp", "You want lost sales back, not more ads"],
   },
   autorank: {
     name: "AutoRank",
@@ -51,6 +54,7 @@ export const videos: Record<string, VideoConfig> = {
     result: { value: 30, suffix: " keywords", label: "moved from page 2 toward page 1, on autopilot" },
     tagline: "SEO that runs itself, guided by your real data.",
     cta,
+    forYou: ["You own a small business website", "You have no time to write blog posts", "You want Google traffic that grows itself"],
   },
   pageforge: {
     name: "PageForge",
@@ -63,6 +67,7 @@ export const videos: Record<string, VideoConfig> = {
     result: { value: 200, suffix: " pages", label: "built and published in an afternoon" },
     tagline: "Blog posts and programmatic SEO pages, from one template.",
     cta,
+    forYou: ["You need many SEO pages fast", "You have the data, not the writers", "You want blog posts and landing pages at scale"],
   },
   paytrail: {
     name: "PayTrail",
@@ -75,6 +80,7 @@ export const videos: Record<string, VideoConfig> = {
     result: { value: 3, suffix: "×", label: "more revenue from the channel you were ignoring" },
     tagline: "See which channel brings paying customers.",
     cta,
+    forYou: ["You sell a SaaS or digital product", "You spend on ads, posts and SEO", "You want to know which one brings money"],
   },
 };
 

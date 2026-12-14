@@ -16,7 +16,7 @@ export function VideoPlayer({ src, poster, title, color }: { src: string; poster
   };
 
   return (
-    <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-ink shadow-2xl ring-1 ring-black/10">
+    <div className="relative aspect-video w-full overflow-hidden bg-ink">
       <video
         ref={ref}
         src={src}
@@ -32,7 +32,7 @@ export function VideoPlayer({ src, poster, title, color }: { src: string; poster
         <button
           type="button"
           onClick={start}
-          className="group absolute inset-0 grid place-items-center bg-gradient-to-t from-black/55 via-black/10 to-transparent"
+          className="group absolute inset-0 grid place-items-center bg-black/20"
           aria-label={`Play the ${title} video`}
         >
           <span
@@ -41,7 +41,7 @@ export function VideoPlayer({ src, poster, title, color }: { src: string; poster
           >
             <svg viewBox="0 0 24 24" className="ml-1 h-7 w-7 fill-current"><path d="M8 5v14l11-7z" /></svg>
           </span>
-          <span className="absolute bottom-4 left-5 text-sm font-medium text-white/90">Watch: {title} in 30 seconds</span>
+          <span className="absolute bottom-3 left-4 bg-paper px-2 py-0.5 font-mono text-xs text-ink">▶ {title} · 36 sec · sound on</span>
         </button>
       )}
     </div>

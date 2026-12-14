@@ -30,7 +30,7 @@ export default function AdminPage() {
           <button className="rounded-xl bg-ink px-5 text-sm font-semibold text-white">Open</button>
         </form>
       ) : (
-        <div className="mt-6 overflow-x-auto rounded-2xl border border-line bg-white">
+        <div className="mt-6 overflow-x-auto border-2 border-ink bg-card">
           <table className="w-full min-w-[800px] text-left text-sm">
             <thead className="bg-paper text-xs text-muted">
               <tr><th className="p-3">Date</th><th>Name</th><th>Product</th><th>Email</th><th>WhatsApp</th><th>Company</th><th>Message</th></tr>

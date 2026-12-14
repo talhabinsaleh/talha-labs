@@ -3,24 +3,19 @@ import { site } from "@/data/products";
 
 export function Navbar() {
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-ink/90 text-white backdrop-blur">
-      <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
-        <Link href="/" className="flex items-center gap-2 font-display text-lg font-bold">
-          <span className="grid h-7 w-7 place-items-center rounded-md bg-lime text-sm font-black text-ink">T</span>
-          {site.name}
+    <header className="border-b rule">
+      <nav className="mx-auto flex max-w-5xl items-baseline justify-between gap-6 px-5 py-5">
+        <Link href="/" className="font-display text-2xl font-semibold tracking-tight">
+          Talha <span className="italic text-marker">Labs</span>
         </Link>
-        <div className="hidden items-center gap-7 text-sm text-white/75 md:flex">
-          <Link href="/#products" className="hover:text-white">Products</Link>
-          <Link href="/#access" className="hover:text-white">How access works</Link>
-          <Link href="/#faq" className="hover:text-white">FAQ</Link>
+        <div className="flex items-baseline gap-5 text-[15px] text-muted">
+          <Link href="/#tools" className="hover:text-ink">Tools</Link>
+          <Link href="/#log" className="hidden hover:text-ink sm:inline">Build log</Link>
+          <Link href="/#buying" className="hidden hover:text-ink sm:inline">How buying works</Link>
+          <Link href="/contact" className="font-semibold text-ink underline decoration-marker decoration-2 underline-offset-4">Write to me</Link>
         </div>
-        <Link
-          href="/contact"
-          className="rounded-full bg-lime px-4 py-2 text-sm font-semibold text-ink transition hover:brightness-95"
-        >
-          Get access
-        </Link>
       </nav>
+      <span className="sr-only">{site.tagline}</span>
     </header>
   );
 }

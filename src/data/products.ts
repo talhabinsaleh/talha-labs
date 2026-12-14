@@ -32,8 +32,8 @@ export const site = {
 
 export const statusLabel: Record<Status, string> = {
   live: "Live",
-  building: "In development",
-  next: "Coming next",
+  building: "Building now",
+  next: "Up next",
 };
 
 export const products: Product[] = [
@@ -83,17 +83,18 @@ export const products: Product[] = [
       body: "An agency's dental client lost 30% of clicks in a month and threatened to leave. DropLens showed that rankings and impressions held, but clicks fell on 41 \"why does my tooth hurt\" questions, the exact pattern of AI Overviews. The agency sent the branded report and kept the client.",
     },
     steps: [
-      { title: "Connect Search Console", body: "Sign in with Google and pick a site. Read-only access." },
-      { title: "We keep the history", body: "Data is saved every day, so you keep more than Google's 16 months." },
-      { title: "Drop finder", body: "Queries where clicks fell but rank and impressions held are flagged in red." },
-      { title: "Client report", body: "A white-label PDF with clicks lost and the reason, sent monthly." },
+      { title: "Sign in with Google", body: "Read-only access to Search Console. DropLens can't change anything." },
+      { title: "Pick a site and a period", body: "Last 7, 28 or 90 days, compared with the period before, by query or by page." },
+      { title: "See every drop, sorted", body: "AI Overview pattern, ranking drop or less demand, with the clicks each one cost." },
+      { title: "Send the client report", body: "One printable page with your agency name and logo, plus a CSV of everything." },
     ],
     features: [
       "AI Overview drop pattern finder",
       "Estimated clicks lost per query",
-      "Unlimited history and exports",
-      "White-label PDF reports",
-      "Monthly auto-email to clients",
+      "Query and page views",
+      "7, 28 or 90-day comparisons",
+      "Branded client report (print to PDF)",
+      "CSV export",
     ],
     audience: "SEO agencies, freelancers and in-house SEO teams",
     price: "$5 / month",
