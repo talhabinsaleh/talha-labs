@@ -28,6 +28,7 @@ export function Footer() {
             <li><Link href="/build-with-me" className="hover:text-marker">Build your idea with me</Link></li>
             <li><Link href="/pricing" className="hover:text-marker">Pricing</Link></li>
             <li><Link href="/about" className="hover:text-marker">About</Link></li>
+            <li><Link href="/privacy" className="hover:text-marker">Privacy</Link></li>
           </ul>
         </div>
       </div>
