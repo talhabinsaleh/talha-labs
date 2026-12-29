@@ -4,7 +4,7 @@ import { products, site, statusLabel } from "@/data/products";
 import { VideoPlayer } from "@/components/VideoPlayer";
 
 export default function Home() {
-  const featured = products.find((p) => p.slug === "cartping")!;
+  const featured = products.find((p) => p.slug === "newdoor")!;
   return (
     <>
       {/* hello */}
@@ -16,7 +16,7 @@ export default function Home() {
             <span className="hi">abandoned carts</span>.
           </h1>
           <p className="mt-6 max-w-xl text-[17px] leading-relaxed text-ink-2">
-            Each tool does one job, costs about $5 a month, and you can watch it, click a sample and use it free for {site.trialDays} days before paying anything. If you get
+            Each tool does one job, most cost about $5 a month, and you can watch it, click a sample and use it free for {site.trialDays} days before paying anything. If you get
             stuck, you message me, not a ticket queue.
           </p>
           <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">

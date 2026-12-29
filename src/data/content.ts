@@ -1,11 +1,13 @@
 import { site } from "./products";
 
 export const log = [
+  { date: "30 Dec 2026", text: "NewDoor is live. It shows sign shops which Chicago businesses just got a license, with a sample sign already drawn for each one." },
+  { date: "15 Dec 2026", text: "CartPing, AutoRank, PageForge and PayTrail are live too." },
   { date: "15 Dec 2026", text: "DropLens is live. Sign in with Google, pick a site, and the first 7 days are free." },
   { date: "15 Dec 2026", text: "DropLens works end to end: it reads Search Console, sorts every drop into AI Overview, ranking or demand, and prints a client report." },
   { date: "15 Dec 2026", text: "Made a short video for every tool. The music is my own, generated in code, so nobody's copyright is in it." },
   { date: "9 Dec 2026", text: "Fanout Radar 2.5: it now captures Gemini's sources as well as ChatGPT's hidden searches." },
-  { date: "Next", text: "CartPing: WhatsApp reminders for abandoned carts." },
+  { date: "Next", text: "NewDoor: more cities, if Chicago sign shops find it useful." },
 ];
 
 export const faqs = [

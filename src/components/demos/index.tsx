@@ -3,6 +3,7 @@ import { CartPingDemo } from "./CartPingDemo";
 import { AutoRankDemo } from "./AutoRankDemo";
 import { PageForgeDemo } from "./PageForgeDemo";
 import { PayTrailDemo } from "./PayTrailDemo";
+import { NewDoorDemo } from "./NewDoorDemo";
 import { FanoutDemo } from "./FanoutDemo";
 
 const demos: Record<string, () => React.ReactNode> = {
@@ -12,6 +13,7 @@ const demos: Record<string, () => React.ReactNode> = {
   autorank: AutoRankDemo,
   pageforge: PageForgeDemo,
   paytrail: PayTrailDemo,
+  newdoor: NewDoorDemo,
 };
 
 export function ProductDemo({ slug }: { slug: string }) {

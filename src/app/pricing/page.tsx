@@ -3,7 +3,7 @@ import Link from "next/link";
 import { products, site, statusLabel } from "@/data/products";
 import { faqs } from "@/data/content";
 
-export const metadata: Metadata = { title: "Pricing", description: "Simple prices: about $5 a month per tool, 7 days free, no card." };
+export const metadata: Metadata = { title: "Pricing", description: "Simple prices: most tools are about $5 a month, 7 days free, no card." };
 
 export default function Pricing() {
   return (
@@ -12,7 +12,7 @@ export default function Pricing() {
         <p className="font-hand text-2xl text-marker">small prices, on purpose</p>
         <h1 className="mt-2 font-display text-5xl font-medium tracking-tight">Pricing</h1>
         <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-ink-2">
-          Every tool is a few dollars a month, with {site.trialDays} days free first and no card. Early users keep their price for as long as they stay.
+          Most tools are a few dollars a month, with {site.trialDays} days free first and no card. Early users keep their price for as long as they stay.
         </p>
 
         <div className="mt-10 overflow-x-auto border-2 border-ink bg-card">

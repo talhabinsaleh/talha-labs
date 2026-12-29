@@ -10,7 +10,7 @@ export default function Tools() {
       <p className="font-hand text-2xl text-marker">everything I&apos;ve built or am building</p>
       <h1 className="mt-2 font-display text-5xl font-medium tracking-tight">All tools</h1>
       <p className="mt-4 max-w-2xl text-[17px] leading-relaxed text-ink-2">
-        Each one solves one problem for SEO people, founders or online shops. Click any tool for its video, a sample you can try, and the full details.
+        Each one solves one problem for SEO people, founders, online shops or local businesses. Click any tool for its video, a sample you can try, and the full details.
       </p>
       <ol className="mt-10 border-t-2 border-ink">
         {products.map((p, i) => (

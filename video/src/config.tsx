@@ -82,5 +82,18 @@ export const videos: Record<string, VideoConfig> = {
     cta,
     forYou: ["You sell a SaaS or digital product", "You spend on ads, posts and SEO", "You want to know which one brings money"],
   },
+  newdoor: {
+    name: "NewDoor",
+    color: "#d9432a",
+    hook: ["A new shop opens.", "Who makes its sign?"],
+    problem: "You hear about it after the sign is up.",
+    Problem: S.NewDoorProblem,
+    steps: ["See who got a license", "Get their sign drawn", "Print the letter", "Track who said yes"],
+    Action: S.NewDoorAction,
+    result: { value: 200, suffix: " shops", label: "about this many on the Chicago list in December 2026, each with a sample sign" },
+    tagline: "New shops near you, with their sign already drawn.",
+    cta: "7-day free trial · No card",
+    forYou: ["You run a sign shop in or near Chicago", "You want to reach new shops first", "You'd rather show a picture than cold call"],
+  },
 };
 

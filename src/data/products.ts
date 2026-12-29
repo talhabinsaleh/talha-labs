@@ -15,6 +15,7 @@ export type Product = {
   compare?: string; // cheapest competitor, for the price card
   proof: string; // market proof, honest
   liveUrl?: string;
+  signIn?: string; // how to start, when it is not "Sign in with Google"
   demoUrl?: string; // working app demo, for products still in development
   video: string; // path under /public
   poster: string;
@@ -22,7 +23,7 @@ export type Product = {
 
 export const site = {
   name: "Talha Labs",
-  tagline: "Small, sharp SaaS tools for SEO teams, founders and online stores.",
+  tagline: "Small, sharp SaaS tools for SEO teams, founders, online stores and local businesses.",
   email: "talhabinsalehasif32@gmail.com",
   whatsapp: "8801700547094",
   whatsappLabel: "+880 1700-547094",
@@ -240,6 +241,40 @@ export const products: Product[] = [
     proof: "DataFast earns about $26K a month from revenue-first analytics.",
     video: "/videos/paytrail.mp4",
     poster: "/videos/paytrail.jpg",
+  },
+  {
+    slug: "newdoor",
+    name: "NewDoor",
+    status: "live",
+    liveUrl: "https://newdoor-cp8.pages.dev",
+    signIn: "Add your shop's name and email and start.",
+    color: "#d9432a",
+    tagline: "For sign shops: see which businesses just got a license, with their sign already drawn.",
+    problem:
+      "A new shop often needs a sign, but the sign maker finds out only after someone else has put one up. The city publishes new licenses, and nobody has time to read them.",
+    story: {
+      title: "Why sign shops need it",
+      body: "Say a bakery gets its license on Monday. NewDoor puts it on your list, draws a sample storefront with the bakery's name on the sign, and prepares a letter. You print both and mail them, or walk in with the picture in your hand.",
+    },
+    steps: [
+      { title: "See who just opened", body: "New Chicago business licenses from the city's public records. Home businesses, offices and big chains are left out." },
+      { title: "Look at their sign", body: "Each shop's name is drawn on an example storefront. Change the words, the color or the sign type." },
+      { title: "Print the letter", body: "A short letter is ready with your shop's details. Edit it, then print it with the picture." },
+      { title: "Keep track", body: "Mark who you contacted, who said yes and who to skip. Your notes stay with each shop." },
+    ],
+    features: [
+      "Newly licensed Chicago shops from the last 45 days",
+      "A sample sign picture for every shop",
+      "Glowing letters, neon or light box, by day or night",
+      "A letter ready to edit and print",
+      "Status and notes for each shop",
+      "Works on a phone",
+    ],
+    audience: "Sign shops in and around Chicago (more cities later)",
+    price: "$99 / month",
+    proof: "The city's list had about 200 newly licensed shops that fit in December 2026. It's a brand new tool, so I can't promise results yet. That's what the free week is for.",
+    video: "/videos/newdoor.mp4",
+    poster: "/videos/newdoor.jpg",
   },
 ];
 

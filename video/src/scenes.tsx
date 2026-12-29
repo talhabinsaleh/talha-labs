@@ -2,6 +2,8 @@ import React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import { Card, INK, MUTED, PAPER, Pill, Rise, body, head, useIn, useT } from "./kit";
 
+import { Storefront } from "../../src/components/demos/Storefront";
+
 type S = React.FC<{ color: string }>;
 const lerp = (f: number, a: number, b: number, from: number, to: number) =>
   interpolate(f, [a, b], [from, to], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
@@ -432,6 +434,65 @@ export const PayTrailAction: S = ({ color }) => {
       </div>
       <div style={{ opacity: lerp(f, 220, 235, 0, 1), background: `${color}1a`, color: INK, borderRadius: 12, padding: "12px 16px", fontSize: 20 }}>
         Reddit: 3× fewer visitors than X, <b>3× more revenue.</b>
+      </div>
+    </Card>
+  );
+};
+
+/* ───────────── NEWDOOR ───────────── */
+const doors = [
+  { n: "Maple Lane", s: "Bakery", a: "Lincoln Square", c: "#ffe3a6" },
+  { n: "Blue Door", s: "Barbers", a: "Pilsen", c: "#4cc9ff" },
+  { n: "Rosa's", s: "Taqueria", a: "Logan Square", c: "#ffb224" },
+];
+
+export const NewDoorProblem: S = ({ color }) => {
+  const f = useCurrentFrame();
+  const steps = [["Monday", "Bakery gets its license"], ["Week 3", "Another sign shop walks in"], ["Week 5", "You drive past. Sign is up."]];
+  return (
+    <Rise delay={4}>
+      <Card style={{ width: 620 }}>
+        <Label>A new bakery on your street</Label>
+        {steps.map(([d, t], i) => (
+          <div key={d} style={{ display: "flex", gap: 22, padding: "24px 0", borderTop: i ? "1px solid #e4e2da" : "none", fontSize: 27, opacity: lerp(f, 14 + i * 28, 28 + i * 28, 0, 1) }}>
+            <span style={{ width: 110, color: MUTED }}>{d}</span>
+            <span style={{ fontWeight: 700, color: i === 2 ? color : INK }}>{t}</span>
+          </div>
+        ))}
+        <div style={{ marginTop: 10, opacity: lerp(f, 100, 115, 0, 1) }}><Pill color={INK} style={{ fontSize: 20, padding: "10px 18px" }}>The license was public on day one</Pill></div>
+      </Card>
+    </Rise>
+  );
+};
+
+export const NewDoorAction: S = ({ color }) => {
+  const f = useCurrentFrame();
+  const letter = f >= 180 && f < 270;
+  const d = doors[f < 270 ? 0 : 1];
+  return (
+    <Card style={{ height: 470, padding: 24 }}>
+      <div style={{ display: "flex", justifyContent: "space-between" }}>
+        <Label>NewDoor · Chicago</Label>
+        <Pill color={color}>{f < 90 ? "New licenses" : f < 180 ? "Sign drawn" : f < 270 ? "Letter ready" : "Saved"}</Pill>
+      </div>
+      <div style={{ display: "flex", gap: 20, marginTop: 18 }}>
+        <div style={{ width: 210 }}>
+          {doors.map((x, i) => (
+            <div key={x.n} style={{ opacity: lerp(f, 12 + i * 16, 26 + i * 16, 0, 1), border: `2px solid ${x === d ? color : "#e4e2da"}`, borderRadius: 14, padding: "12px 14px", marginBottom: 12 }}>
+              <div style={{ fontSize: 18, fontWeight: 700 }}>{x.n} {x.s}</div>
+              <div style={{ fontSize: 15, color: MUTED, marginTop: 4 }}>{x.a}</div>
+              {i === 0 && <div style={{ fontSize: 15, fontWeight: 700, color: "#15803d", marginTop: 6, opacity: lerp(f, 280, 292, 0, 1) }}>Said yes ✓</div>}
+            </div>
+          ))}
+        </div>
+        <div style={{ flex: 1, opacity: lerp(f, 60, 80, 0, 1) }}>
+          <div style={{ borderRadius: 12, overflow: "hidden" }}>
+            <Storefront name={d.n} sub={d.s} color={d.c} font={head} style={f < 270 ? "glow" : "neon"} lit={f < 270 ? lerp(f, 95, 125, 0.12, 1) : 1} />
+          </div>
+          <div style={{ marginTop: 14, background: PAPER, borderRadius: 12, padding: "14px 16px", fontSize: 17, lineHeight: 1.45, opacity: lerp(f, 180, 195, 0, 1) }}>
+            {letter ? "Hello Maple Lane team, congratulations on your new business license. We made a first idea of your sign…" : "Next: Blue Door Barbers. The picture and the letter are ready to print."}
+          </div>
+        </div>
       </div>
     </Card>
   );

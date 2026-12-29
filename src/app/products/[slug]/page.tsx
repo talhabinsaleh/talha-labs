@@ -124,7 +124,7 @@ export default async function ProductPage({ params }: PageProps<"/products/[slug
             ) : live ? (
               <>
                 <li>{site.trialDays} days free, no card.</li>
-                <li>Sign in with Google and start.</li>
+                <li>{p.signIn ?? "Sign in with Google and start."}</li>
                 <li>To keep it, message me. Switched on the same day.</li>
               </>
             ) : (
