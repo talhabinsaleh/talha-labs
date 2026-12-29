@@ -12,6 +12,7 @@ const code = IBM_Plex_Mono({ variable: "--font-code", subsets: ["latin"], weight
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
+  verification: { google: "T7TCpao5ipxfFmob_AsvB72OXiibOJPiMYzdpvM0FWQ" },
   title: { default: `${site.name}: small tools for SEO people, founders and shops`, template: `%s · ${site.name}` },
   description: site.tagline,
   openGraph: { title: site.name, description: site.tagline, url: site.url, siteName: site.name, type: "website", images: ["/og.png"] },
