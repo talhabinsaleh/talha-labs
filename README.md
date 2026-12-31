@@ -6,7 +6,7 @@ Each product page has a 30-second animated explainer, a clickable sample with de
 ## Products
 | Product | Status |
 |---|---|
-| Fanout Radar | Live (free Chrome extension) |
+| Fanout Radar | Live (Chrome extension, 7 days free, then $5 a month) |
 | DropLens | In development |
 | CartPing, AutoRank, PageForge, PayTrail | Coming next |
 

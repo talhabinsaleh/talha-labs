@@ -14,7 +14,7 @@ export const videos: Record<string, VideoConfig> = {
     Action: S.FanoutAction,
     result: { value: 4, suffix: " searches", label: "hidden behind one question, now in your report" },
     tagline: "See the exact searches ChatGPT and Gemini run.",
-    cta: "Free Chrome extension",
+    cta: "7 days free · No card",
     forYou: ["You do SEO and want AI search traffic", "You write content for ChatGPT & Gemini", "You want proof, not guesses"],
   },
   droplens: {
