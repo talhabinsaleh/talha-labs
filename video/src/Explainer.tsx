@@ -222,7 +222,7 @@ const End: React.FC<{ c: VideoConfig }> = ({ c }) => {
         </div>
       </Rise>
       <Rise delay={44}>
-        <div style={{ marginTop: 22, color: INK, fontSize: 26, fontWeight: 800 }}>talha-labs.pages.dev</div>
+        <div style={{ marginTop: 22, color: INK, fontSize: 26, fontWeight: 800 }}>saaslabx.com</div>
       </Rise>
     </AbsoluteFill>
   );

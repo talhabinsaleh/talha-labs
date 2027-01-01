@@ -1,7 +1,7 @@
 import { VideoConfig } from "./Explainer";
 import * as S from "./scenes";
 
-const cta = "7-day free trial · Message me to start";
+const cta = "Free for 7 days, then $7 a month";
 
 export const videos: Record<string, VideoConfig> = {
   "fanout-radar": {
@@ -14,7 +14,7 @@ export const videos: Record<string, VideoConfig> = {
     Action: S.FanoutAction,
     result: { value: 4, suffix: " searches", label: "hidden behind one question, now in your report" },
     tagline: "See the exact searches ChatGPT and Gemini run.",
-    cta: "7 days free · No card",
+    cta,
     forYou: ["You do SEO and want AI search traffic", "You write content for ChatGPT & Gemini", "You want proof, not guesses"],
   },
   droplens: {
@@ -38,7 +38,7 @@ export const videos: Record<string, VideoConfig> = {
     Problem: S.CartProblem,
     steps: ["Connect your store", "Cart left behind", "WhatsApp reminder", "Sale recovered"],
     Action: S.CartAction,
-    result: { value: 84, prefix: "$", label: "back from one message. Free for 25 carts a month." },
+    result: { value: 84, prefix: "$", label: "back from one message. In the shopper's own language." },
     tagline: "Win back abandoned carts on WhatsApp.",
     cta,
     forYou: ["You sell online with Shopify or WooCommerce", "Your shoppers live on WhatsApp", "You want lost sales back, not more ads"],
@@ -53,7 +53,7 @@ export const videos: Record<string, VideoConfig> = {
     Action: S.AutoRankAction,
     result: { value: 30, suffix: " keywords", label: "found on page 2, planned into a month of articles" },
     tagline: "Your SEO content calendar, from your real data.",
-    cta,
+    cta: "Free for 7 days, then $8 a month",
     forYou: ["You own a small business website", "You have no time to write blog posts", "You want articles Google is already half-ranking"],
   },
   pageforge: {
@@ -92,7 +92,7 @@ export const videos: Record<string, VideoConfig> = {
     Action: S.NewDoorAction,
     result: { value: 200, suffix: " shops", label: "about this many on the Chicago list in December 2026, each with a sample sign" },
     tagline: "New shops near you, with their sign already drawn.",
-    cta: "7-day free trial · No card",
+    cta: "Free for 7 days, then $10 a month",
     forYou: ["You run a sign shop in or near Chicago", "You want to reach new shops first", "You'd rather show a picture than cold call"],
   },
 };
